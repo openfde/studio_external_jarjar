@@ -37,7 +37,7 @@ include $(BUILD_HOST_JAVA_LIBRARY)
 ##################################################
 include $(CLEAR_VARS)
 
-LOCAL_PREBUILT_JAVA_LIBRARIES := \
+LOCAL_PREBUILT_STATIC_JAVA_LIBRARIES := \
     jarjar-asm:lib/asm-4.0$(COMMON_JAVA_PACKAGE_SUFFIX) \
     jarjar-asm-commons:lib/asm-commons-4.0$(COMMON_JAVA_PACKAGE_SUFFIX) \
     jarjar-maven-plugin-api:lib/maven-plugin-api$(COMMON_JAVA_PACKAGE_SUFFIX) \
