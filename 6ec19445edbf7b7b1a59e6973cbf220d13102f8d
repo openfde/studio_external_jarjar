@@ -1,0 +1,8 @@
+Code-Review+2: Joachim Sauer <jsauer@google.com>
+Verified+1: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Colin Cross <ccross@android.com>
+Submitted-at: Tue, 14 Feb 2017 19:03:45 +0000
+Reviewed-on: https://android-review.googlesource.com/337250
+Project: platform/external/jarjar
+Branch: refs/heads/master
