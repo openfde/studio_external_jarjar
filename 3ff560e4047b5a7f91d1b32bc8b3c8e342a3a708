@@ -22,6 +22,30 @@
       "revId": "3ff560e4047b5a7f91d1b32bc8b3c8e342a3a708",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4461f20_f106c3a3",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2017-06-06T17:16:05Z",
+      "side": 1,
+      "message": "Sure, we can add android-libcore-team+review@ here.\nI only found some email addresses from Gerrit and Git log;\ndidn\u0027t know which email group should be used.\nEven with group email address, some individual email addresses would still be needed so later we can check owner approval. Right now, Gerrit cannot expand group email to individual email and code review vote records have individual email.",
+      "parentUuid": "204b5c85_f3fb29fa",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "3ff560e4047b5a7f91d1b32bc8b3c8e342a3a708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
