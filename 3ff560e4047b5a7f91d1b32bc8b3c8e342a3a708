@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "204b5c85_f3fb29fa",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2017-06-06T16:59:14Z",
+      "side": 1,
+      "message": "Generally, can we (additionally) have team alias owners for a fallback now we have them?\n\n[I\u0027ve seen a few OWNERS files going in with just a couple of individuals. Teams tend to live on beyond the tenure of individual Googlers / memberships of teams so I think it\u0027ll be good practice to do so.\n\nFor example, for this and any others I\u0027m down for we should add android-libcore-team+review@]\n\nI\u0027m not super enthusiastic to \"own\" this but a member of the core libraries team like me is probably a good start. It\u0027s a build tool, so perhaps dwillemsen@ or another build person should be added too.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "3ff560e4047b5a7f91d1b32bc8b3c8e342a3a708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
