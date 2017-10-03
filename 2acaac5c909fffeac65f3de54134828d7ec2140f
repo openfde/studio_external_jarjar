@@ -1,0 +1,11 @@
+Code-Review+2: Dan Willemsen <dwillemsen@google.com>
+Code-Review+2: Paul Duffin <paulduffin@google.com>
+Code-Review+2: Neil Fuller <nfuller@google.com>
+Verified+1: Colin Cross <ccross@android.com>
+Autosubmit+1: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 03 Oct 2017 12:20:46 +0000
+Reviewed-on: https://android-review.googlesource.com/499581
+Project: platform/external/jarjar
+Branch: refs/heads/master
