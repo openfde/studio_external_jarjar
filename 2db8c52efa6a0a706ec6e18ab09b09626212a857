@@ -1,0 +1,9 @@
+Code-Review+1: Liam Miller-Cushon <cushon@google.com>
+Code-Review+2: Neil Fuller <nfuller@google.com>
+Verified+1: Tobias Thierer <tobiast@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Tobias Thierer <tobiast@google.com>
+Submitted-at: Fri, 09 Feb 2018 11:49:07 +0000
+Reviewed-on: https://android-review.googlesource.com/497292
+Project: platform/external/jarjar
+Branch: refs/heads/master
