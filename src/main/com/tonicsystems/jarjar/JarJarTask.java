@@ -45,7 +45,7 @@ public class JarJarTask extends AntJarProcessor
     }
 
     public void execute() throws BuildException {
-        MainProcessor proc = new MainProcessor(patterns, verbose, false);
+        MainProcessor proc = new MainProcessor(patterns, verbose, false, false);
         execute(proc);
         try {
             proc.strip(getDestFile());

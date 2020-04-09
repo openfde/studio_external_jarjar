@@ -43,7 +43,7 @@ public class JarJarMojo extends AbstractMojo
                 patterns = RulesFileParser.parse(rulesFile);
             }
             // TODO: refactor with Main.java
-            MainProcessor proc = new MainProcessor(patterns, verbose, true);
+            MainProcessor proc = new MainProcessor(patterns, verbose, true, false);
             StandaloneJarProcessor.run(fromJar, toJar, proc);
             proc.strip(toJar);
         } catch (IOException e) {
