@@ -16,6 +16,8 @@
 
 package com.tonicsystems.jarjar;
 
+import com.android.jarjar.RemoveAndroidCompatAnnotationsJarTransformer;
+
 import com.tonicsystems.jarjar.util.*;
 import java.io.File;
 import java.io.IOException;
@@ -52,6 +54,9 @@ class MainProcessor implements JarProcessor
         if (kp != null)
             processors.add(kp);
         processors.add(new ZapProcessor(zapList));
+        // ANDROID-BEGIN: Add an Android-specific transformer to strip compat annotations
+        processors.add(new RemoveAndroidCompatAnnotationsJarTransformer(pr));
+        // ANDROID-END: Add an Android-specific transformer to strip compat annotations
         processors.add(new JarTransformerChain(new RemappingClassTransformer[]{ new RemappingClassTransformer(pr) }));
         processors.add(new ResourceProcessor(pr));
         chain = new JarProcessorChain(processors.toArray(new JarProcessor[processors.size()]));
