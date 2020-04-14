@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "30d96bf0_2f1c9fe2",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2020-04-14T13:41:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "44940ced_713b888c",
+      "range": {
+        "startLine": 98,
+        "startChar": 34,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "61498b9d_0b9327d8",
         "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "912c2b32_2dba72cc",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2020-04-14T13:41:27Z",
+      "side": 1,
+      "message": "Removed the lambda. It was just a leftover of my experimentation with jarjar -- where I was trying to optimize what gets visited / parsed. Sorry about that.",
+      "parentUuid": "61498b9d_0b9327d8",
+      "range": {
+        "startLine": 99,
+        "startChar": 16,
+        "endLine": 99,
+        "endChar": 24
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
