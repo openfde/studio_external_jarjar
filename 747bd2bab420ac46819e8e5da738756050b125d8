@@ -117,6 +117,30 @@
       "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ae27d2a_997ea233",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-04-14T14:30:23Z",
+      "side": 1,
+      "message": "Ok. Thanks for trying, sorry for the expense. Maybe a comment above visitorSupplier.get():\n\n// Only get() the AnnotationVisitor if the annotation is to be included. Invoking \n// super.visitAnnotation(descriptor, visible) causes the annotation to be included in the \n// output even if the resulting AnnotationVisitor is not returned / used.",
+      "parentUuid": "1f61eb3f_e655f9f8",
+      "range": {
+        "startLine": 99,
+        "startChar": 16,
+        "endLine": 99,
+        "endChar": 24
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
