@@ -141,6 +141,30 @@
       "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf7a3ef2_3df331bb",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2020-04-14T14:45:06Z",
+      "side": 1,
+      "message": "Done. Thank you!",
+      "parentUuid": "1ae27d2a_997ea233",
+      "range": {
+        "startLine": 99,
+        "startChar": 16,
+        "endLine": 99,
+        "endChar": 24
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
