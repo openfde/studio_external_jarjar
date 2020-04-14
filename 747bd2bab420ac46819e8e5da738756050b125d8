@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44940ced_713b888c",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-04-14T10:44:22Z",
+      "side": 1,
+      "message": "filterAnnotation\n-\u003e createFilterAnnotationsVisitor ?\n-\u003e visitAnnotationCommon?",
+      "range": {
+        "startLine": 98,
+        "startChar": 34,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "61498b9d_0b9327d8",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-04-14T10:44:22Z",
+      "side": 1,
+      "message": "I don\u0027t really know jarjar so feel free to point out I\u0027m being daft: the code creates a Supplier to delay creation of the AnnotationVisitor, which is then called most of the time. Is there an advantage in adding the indirection / lambda? Are you worried about side effects of calling super.visitAnnotation(descriptor, visible) in the caller? i.e. why pass the Supplier\u003cAnnotationVisitor\u003e and not the AnnotationVisitor?\n\nI assume the default AnnotationVisitor just does what is needed to copy the annotation across / leave it in place.",
+      "range": {
+        "startLine": 99,
+        "startChar": 16,
+        "endLine": 99,
+        "endChar": 24
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
