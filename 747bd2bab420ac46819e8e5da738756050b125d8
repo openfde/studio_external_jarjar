@@ -93,6 +93,30 @@
       "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f61eb3f_e655f9f8",
+        "filename": "src/main/com/tonicsystems/jarjar/util/AnnotationJarTransformer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2020-04-14T13:45:31Z",
+      "side": 1,
+      "message": "This comment is not true. I kept the lambda. Without those, annotations are not dropped actually. I don\u0027t fully understand how ASM works, but from what I\u0027ve seen it handles annotations in a special way (e.g. it has a special writer for them).",
+      "parentUuid": "912c2b32_2dba72cc",
+      "range": {
+        "startLine": 99,
+        "startChar": 16,
+        "endLine": 99,
+        "endChar": 24
+      },
+      "revId": "747bd2bab420ac46819e8e5da738756050b125d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
