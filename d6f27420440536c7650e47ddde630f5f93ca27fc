@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "12fd35be_34a0d92d",
+        "filename": "src/main/com/tonicsystems/jarjar/Main.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-04-15T23:08:07Z",
+      "side": 0,
+      "message": "Can you minimize the changes by keeping these?",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 19
+      },
+      "revId": "d6f27420440536c7650e47ddde630f5f93ca27fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
