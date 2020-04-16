@@ -22,6 +22,30 @@
       "revId": "d6f27420440536c7650e47ddde630f5f93ca27fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0bf0d9ea_08ddd808",
+        "filename": "src/main/com/tonicsystems/jarjar/Main.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2020-04-16T09:25:19Z",
+      "side": 0,
+      "message": "Done. Oops, intellij is too smart. :-)",
+      "parentUuid": "12fd35be_34a0d92d",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 19
+      },
+      "revId": "d6f27420440536c7650e47ddde630f5f93ca27fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
