@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c7d53a33_dbce3cea",
+        "filename": "src/android/com/android/jarjar/RemoveAndroidCompatAnnotationsJarTransformer.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-04-20T08:53:27Z",
+      "side": 1,
+      "message": "Out of interest, did you test this with members that have multiple annotations? i.e. with the one you want to strip and one you don\u0027t. I assume this will only strip the one you want to exclude, and leaves the ones you\u0027re not interested in.",
+      "range": {
+        "startLine": 117,
+        "startChar": 19,
+        "endLine": 117,
+        "endChar": 41
+      },
+      "revId": "c5dd72b042e02944e71ed0d961d86e9f0fc5e3e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5aaa05a9_092ad9ba",
+        "filename": "src/main/com/tonicsystems/jarjar/JarJarMojo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-04-20T08:53:27Z",
+      "side": 1,
+      "message": "Nit: For literal parameters it can help readability to either pull out a final variable....\n\nfinal boolean preferCheese \u003d false;\n..., preferCheese);\n\n...or an inline comment:\n\n...true, false /* preferCheese*/);\n\n... so the reader doesn\u0027t have to visit the callee code.\n\nNit: Also Android patch comments (but this will be more obvious). Consider overloading the MainProcessor constructor to keep the original signature / default the new final parameter instead - it\u0027ll save work / help localize the patch.",
+      "range": {
+        "startLine": 46,
+        "startChar": 81,
+        "endLine": 46,
+        "endChar": 82
+      },
+      "revId": "c5dd72b042e02944e71ed0d961d86e9f0fc5e3e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99560894_347815f6",
+        "filename": "src/main/com/tonicsystems/jarjar/JarJarTask.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-04-20T08:53:27Z",
+      "side": 1,
+      "message": "Suggestions as previous.",
+      "range": {
+        "startLine": 48,
+        "startChar": 73,
+        "endLine": 48,
+        "endChar": 78
+      },
+      "revId": "c5dd72b042e02944e71ed0d961d86e9f0fc5e3e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
