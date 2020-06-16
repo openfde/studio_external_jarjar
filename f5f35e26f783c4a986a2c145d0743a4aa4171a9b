@@ -1,0 +1,9 @@
+Code-Review+2: Tor Norbye <tnorbye@google.com>
+Code-Review+2: David Sehr <sehr@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Aurimas Liutikas <aurimas@google.com>
+Submitted-at: Tue, 16 Jun 2020 21:58:34 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/jarjar/+/1339699
+Project: platform/external/jarjar
+Branch: refs/heads/master
