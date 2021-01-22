@@ -12,6 +12,17 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+package {
+    default_applicable_licenses: ["external_jarjar_license"],
+}
+
+license {
+    name: "external_jarjar_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: ["LICENSE.txt","NOTICE"],
+}
+
 java_library_host {
     name: "jarjar",
     manifest: "manifest.txt",
