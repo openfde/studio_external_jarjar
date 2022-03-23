@@ -36,6 +36,12 @@ license {
     ],
 }
 
+java_binary_host {
+    name: "jarjar-binary",
+    static_libs: ["jarjar"],
+    manifest: "manifest.txt",
+}
+
 java_library_host {
     name: "jarjar",
     manifest: "manifest.txt",
