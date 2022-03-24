@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3deb3094_87116e2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1793992
+      },
+      "writtenOn": "2022-03-24T15:21:35Z",
+      "side": 1,
+      "message": "Can you please add some info about why it is needed and bugId if there is any?",
+      "revId": "3bdfa82ec9ab5aff951a98c194aa975e0be554bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
