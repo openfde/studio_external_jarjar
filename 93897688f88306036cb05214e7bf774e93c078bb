@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "101b4b71_a8e68c86",
+        "filename": "res/com/tonicsystems/jarjar/help.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-05-10T18:18:14Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "32373b46_3a67ee30",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "de182e71_7d2cfd62",
