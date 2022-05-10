@@ -16,6 +16,57 @@
       "message": "It seemed easiest to add the strip annotations option in jarjar as the tool is already handled from Soong. As an alternative, I could add a separate tool that deals with the removal of annotations, but this will also need Soong changes to match.",
       "revId": "93897688f88306036cb05214e7bf774e93c078bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea06ff69_48462da1",
+        "filename": "res/com/tonicsystems/jarjar/help.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-05-10T17:28:37Z",
+      "side": 1,
+      "message": "Does \"zap\" not remove references to the class?",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de182e71_7d2cfd62",
+        "filename": "src/main/com/tonicsystems/jarjar/MainProcessor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-05-10T17:28:37Z",
+      "side": 1,
+      "message": "Add `// ANDROID-END`",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a98aeea_03998af4",
+        "filename": "src/main/com/tonicsystems/jarjar/RulesFileParser.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-05-10T17:28:37Z",
+      "side": 1,
+      "message": "Add // ANDROID_END",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
