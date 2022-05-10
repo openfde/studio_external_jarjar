@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "32373b46_3a67ee30",
+        "filename": "res/com/tonicsystems/jarjar/help.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2022-05-10T18:14:16Z",
+      "side": 1,
+      "message": "No, it didn\u0027t seem to remove, at least for annotations - unless I got the rule wrong somehow.",
+      "parentUuid": "ea06ff69_48462da1",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "de182e71_7d2cfd62",
         "filename": "src/main/com/tonicsystems/jarjar/MainProcessor.java",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "writtenOn": "2022-05-10T17:28:37Z",
       "side": 1,
       "message": "Add `// ANDROID-END`",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00b1877e_0d6f022f",
+        "filename": "src/main/com/tonicsystems/jarjar/MainProcessor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2022-05-10T18:14:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "de182e71_7d2cfd62",
       "revId": "93897688f88306036cb05214e7bf774e93c078bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -65,6 +101,24 @@
       "writtenOn": "2022-05-10T17:28:37Z",
       "side": 1,
       "message": "Add // ANDROID_END",
+      "revId": "93897688f88306036cb05214e7bf774e93c078bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "769e1420_99339832",
+        "filename": "src/main/com/tonicsystems/jarjar/RulesFileParser.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2022-05-10T18:14:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1a98aeea_03998af4",
       "revId": "93897688f88306036cb05214e7bf774e93c078bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
