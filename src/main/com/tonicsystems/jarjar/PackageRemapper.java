@@ -16,7 +16,6 @@
 
 package com.tonicsystems.jarjar;
 
-import org.objectweb.asm.*;
 import org.objectweb.asm.commons.*;
 import java.util.*;
 import java.util.regex.Pattern;
@@ -28,7 +27,10 @@ class PackageRemapper extends Remapper
     private static final Pattern ARRAY_FOR_NAME_PATTERN
         = Pattern.compile("\\[L[\\p{javaJavaIdentifierPart}\\.]+?;");
 
-    private final List<Wildcard> wildcards;
+    // Map (plainTextPrefix) -> (list of Wildcard with that prefix), where keys cannot be
+    // prefixes of each other except for the empty key. This is equivalent to the empty prefix +
+    // the first layer of a prefix trie.
+    private final TreeMap<String, List<Wildcard>> wildcards;
     private final Map<String, String> typeCache = new HashMap<String, String>();
     private final Map<String, String> pathCache = new HashMap<String, String>();
     private final Map<Object, String> valueCache = new HashMap<Object, String>();
@@ -36,7 +38,33 @@ class PackageRemapper extends Remapper
 
     public PackageRemapper(List<Rule> ruleList, boolean verbose) {
         this.verbose = verbose;
-        wildcards = PatternElement.createWildcards(ruleList);
+        List<Wildcard> allWildcards = PatternElement.createWildcards(ruleList);
+        wildcards = new TreeMap<>();
+        allWildcards.sort(Comparator.comparing(Wildcard::getPlainTextPrefix));
+        for (final Wildcard w : allWildcards) {
+            final List<Wildcard> lst;
+            final String existing = findNonEmptyPrefix(wildcards, w.getPlainTextPrefix());
+            if (existing != null) {
+                lst = wildcards.get(existing);
+            } else {
+                lst = new ArrayList<>();
+                wildcards.put(w.getPlainTextPrefix(), lst);
+            }
+            lst.add(w);
+        }
+    }
+
+    private static String findNonEmptyPrefix(
+            TreeMap<String, List<Wildcard>> wildcards, String value) {
+        final String highestBefore = wildcards.floorKey(value);
+        // Because the map does not contain keys that are prefixes of each other except for the
+        // empty key, there can be at most one prefix of the value, and that prefix will be the
+        // highest key ordered before the value (any non-prefix key would have a character
+        // difference with the prefix and so be ordered before the prefix or after the value).
+        if (highestBefore != null && !highestBefore.isEmpty() && value.startsWith(highestBefore)) {
+            return highestBefore;
+        }
+        return null;
     }
 
     // also used by KeepProcessor
@@ -118,8 +146,23 @@ class PackageRemapper extends Remapper
     }
 
     private String replaceHelper(String value) {
-        for (Wildcard wildcard : wildcards) {
-            String test = wildcard.replace(value);
+        Wildcard minMatchingRule = null;
+        String prefix = findNonEmptyPrefix(wildcards, value);
+        if (prefix == null && wildcards.containsKey("")) {
+            prefix = "";
+        }
+        if (prefix == null) {
+            return value;
+        }
+        for (Wildcard rule : wildcards.get(prefix)) {
+            if ((minMatchingRule == null || rule.getRuleIndex() < minMatchingRule.getRuleIndex())
+                    && rule.matches(value)) {
+                minMatchingRule = rule;
+            }
+        }
+
+        if (minMatchingRule != null) {
+            String test = minMatchingRule.replace(value);
             if (test != null)
                 return test;
         }
