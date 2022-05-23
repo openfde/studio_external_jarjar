@@ -16,6 +16,23 @@
       "message": "Thinking about it a bit more I actually made a full trie of the wildcards instead of just the first level. This way jarjar won\u0027t suddenly become slower if a very generic rule like android.** is added, and I think it\u0027s cleaner (and moves the complexity to a dedicated class). Sorry for the change since first patch, the general idea is the same though.\n\nRe-done the checks as described in commit message, and runtime didn\u0027t change much. FYI the script I use to check is:\n\n  #!/bin/bash\n  set -e\n  BUILD_LOG\u003d~/jarjar_optim/fullbuild.log.gz\n  REPORT\u003d/tmp/report_$1.txt\n  \u003e \"$REPORT\"\n  while read cmd; do\n    /usr/bin/time -o /tmp/time -f %E bash -c \"$cmd\" \u003e /dev/null\n    out\u003d$(echo \"$cmd\" | cut -d\u0027 \u0027 -f16)\n    echo \"$(md5sum $out) $(cat /tmp/time)\" | tee -a \"$REPORT\"\n  done \u003c \u003c(grep -o \"rm -f .\\+\\-jar out/host/linux-x86/framework/jarjar\\.jar process .\\+; exit 1)\" \u003c(gzip -cd $BUILD_LOG))",
       "revId": "e3db807ac093f42e2bf3d6ad3979a4a500cd4e49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34369d87_9a8ca35f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2022-05-23T10:11:13Z",
+      "side": 1,
+      "message": "It\u0027d be good to have test coverage here, but this is a separate issue. I\u0027ve filed b/233581302 to see about syncing jarjar off of the public google3 mirror, we could look at tests after this.",
+      "revId": "e3db807ac093f42e2bf3d6ad3979a4a500cd4e49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
