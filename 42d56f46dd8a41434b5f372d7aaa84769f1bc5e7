@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6499fbe_b103bc39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-05-24T05:37:51Z",
+      "side": 1,
+      "message": "FYI created https://github.com/google/jarjar/pull/10, but it looks like the external repository doesn\u0027t even build; and after fixing the build, it crashes with \"java.lang.NoClassDefFoundError: com/tonicsystems/jarjar/asm/commons/ModuleHashesAttribute\".\nStill, I\u0027ll try to get this upstream to help with b/233581302 later",
+      "parentUuid": "fa196796_2325d4fb",
+      "revId": "42d56f46dd8a41434b5f372d7aaa84769f1bc5e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "adccd5f1_a00ab184",
