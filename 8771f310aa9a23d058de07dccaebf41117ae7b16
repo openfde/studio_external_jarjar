@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b5f1d13_054a1bdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550939
+      },
+      "writtenOn": "2022-11-17T17:59:55Z",
+      "side": 1,
+      "message": "LGTM (but I know nothing about this jarjar tool, lint assigned me to reviewers).",
+      "revId": "8771f310aa9a23d058de07dccaebf41117ae7b16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
