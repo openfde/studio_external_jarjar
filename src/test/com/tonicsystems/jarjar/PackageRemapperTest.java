@@ -35,14 +35,16 @@ extends TestCase
     public void testMapValue() {
       assertUnchangedValue("[^\\s;/@&=,.?:+$]");
       assertUnchangedValue("[Ljava/lang/Object;");
-      assertUnchangedValue("[Lorg/example/Object;");
       assertUnchangedValue("[Ljava.lang.Object;");
       assertUnchangedValue("[Lorg.example/Object;");
       assertUnchangedValue("[L;");
       assertUnchangedValue("[Lorg.example.Object;;");
       assertUnchangedValue("[Lorg.example.Obj ct;");
       assertUnchangedValue("org.example/Object");
+      assertUnchangedValue("(ILfoo/bar/Baz;");
 
+      assertEquals("(I[Lfoo/example/Object;)Lfoo/bar/Baz;", remapper.mapValue("(I[Lorg/example/Object;)Lorg/bar/Baz;"));
+      assertEquals("[Lfoo/example/Object;", remapper.mapValue("[Lorg/example/Object;"));
       assertEquals("[Lfoo.example.Object;", remapper.mapValue("[Lorg.example.Object;"));
       assertEquals("foo.example.Object", remapper.mapValue("org.example.Object"));
       assertEquals("foo/example/Object", remapper.mapValue("org/example/Object"));

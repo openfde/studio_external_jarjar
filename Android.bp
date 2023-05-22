@@ -49,6 +49,9 @@ java_library_host {
     static_libs: [
         "ow2-asm",
         "ow2-asm-commons",
+        "kotlin-annotations",
+        "kotlin-stdlib-jdk8",
+        "kotlinx_metadata_jvm",
     ],
 
     libs: [

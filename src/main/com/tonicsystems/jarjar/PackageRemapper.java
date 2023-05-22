@@ -33,6 +33,20 @@ class PackageRemapper extends Remapper
     private final Map<Object, String> valueCache = new HashMap<Object, String>();
     private final boolean verbose;
 
+    // ANDROID-BEGIN: b/283840570 remap packages in kotlin metadata
+    private static final Pattern METHOD_DESCRIPTOR_PATTERN
+            = Pattern.compile("^\\([\\[;\\p{javaJavaIdentifierPart}/]*\\)\\[?[\\p{javaJavaIdentifierPart}/]+?;?");
+
+    private static final Pattern FIELD_DESCRIPTOR_PATTERN
+            = Pattern.compile("\\[?L[\\p{javaJavaIdentifierPart}/]+?;");
+
+    static boolean isDescriptor(String value) {
+        return METHOD_DESCRIPTOR_PATTERN.matcher(value).matches() ||
+                FIELD_DESCRIPTOR_PATTERN.matcher(value).matches();
+    }
+    // ANDROID-END: b/283840570 remap packages in kotlin metadata
+
+
     public PackageRemapper(List<Rule> ruleList, boolean verbose) {
         this.verbose = verbose;
         wildcards = new WildcardTrie(PatternElement.createWildcards(ruleList));
@@ -91,7 +105,20 @@ class PackageRemapper extends Remapper
                     String desc2 = mapDesc(desc1);
                     if (!desc2.equals(desc1))
                         return desc2.replace('/', '.');
-                } else {
+                }
+                // ANDROID-BEGIN: b/283840570 remap packages in kotlin metadata
+                else if (isDescriptor(s)) {
+                    String result;
+                    try {
+                        result = mapDesc(s);
+                    }
+                    catch (Exception e) {
+                        return s;
+                    }
+                    return result;
+                }
+                // ANDROID-END: b/283840570 remap packages in kotlin metadata
+                else {
                     s = mapPath(s);
                     if (s.equals(value)) {
                         boolean hasDot = s.indexOf('.') >= 0;
