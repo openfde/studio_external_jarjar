@@ -16,6 +16,7 @@
 
 package com.tonicsystems.jarjar;
 
+import com.android.jarjar.KotlinModuleJarProcessor;
 import com.android.jarjar.StripAnnotation;
 import com.tonicsystems.jarjar.util.*;
 import java.io.File;
@@ -79,6 +80,9 @@ class MainProcessor implements JarProcessor
             processors.add(new StripAnnotationsJarTransformer(stripAnnotationList));
         }
         // ANDROID-END: b/222743634 Strip annotations from system module stubs
+        // ANDROID-BEGIN: b/283840570 remap packages in kotlin metadata
+        processors.add(new KotlinModuleJarProcessor(pr));
+        // ANDROID-END: b/283840570 remap packages in kotlin metadata
         processors.add(new JarTransformerChain(new RemappingClassTransformer[]{ new RemappingClassTransformer(pr) }));
         processors.add(new ResourceProcessor(pr));
         chain = new JarProcessorChain(processors.toArray(new JarProcessor[processors.size()]));
