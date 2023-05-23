@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d9538ed_e7167b93",
+        "filename": "build.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-05-23T12:35:26Z",
+      "side": 1,
+      "message": "For Android.bp it should be fine as ow2-asm is already on 9.4 (https://cs.android.com/android/platform/superproject/+/master:external/ow2-asm/METADATA)",
+      "revId": "6645b96a0e86afd87a273ab65f36855a0b40f644",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fcc80dd_d69735e8",
+        "filename": "build.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-05-23T12:35:26Z",
+      "side": 1,
+      "message": "In Android.bp add `kotlin-annotations` to static libs (https://cs.android.com/android/platform/superproject/+/master:external/kotlinc/Android.bp;l\u003d20).",
+      "revId": "6645b96a0e86afd87a273ab65f36855a0b40f644",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "607a7c41_7dd26f88",
+        "filename": "build.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-05-23T12:35:26Z",
+      "side": 1,
+      "message": "These could be used in Android.bp by including the right library from https://cs.android.com/android/platform/superproject/+/master:external/kotlinc/Android.bp?q\u003df:bp%20kotlin-stdlib - if not available maybe best to add the jar there and create a new build module that is used here.",
+      "revId": "6645b96a0e86afd87a273ab65f36855a0b40f644",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43c087d7_c4bd17db",
+        "filename": "build.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-05-23T12:35:26Z",
+      "side": 1,
+      "message": "I\u0027m not sure about this one, I can\u0027t see it in external/kotlinc, but maybe it could be added there.",
+      "revId": "6645b96a0e86afd87a273ab65f36855a0b40f644",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5584f03b_035b7b85",
+        "filename": "build.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-05-23T12:35:26Z",
+      "side": 1,
+      "message": "You can use `kotlinx_metadata_jvm` in Android.bp (https://cs.android.com/android/platform/superproject/+/master:external/kotlinc/Android.bp;l\u003d20)",
+      "revId": "6645b96a0e86afd87a273ab65f36855a0b40f644",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "285aa17f_635990ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-05-23T12:35:26Z",
+      "side": 1,
+      "message": "I edited Android.bp and added there the kotlin dependencies. Added ccross@ for a second opinion on dealing with these.",
+      "revId": "9cef4218145fc84039a151e41dbe039ce019298f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
