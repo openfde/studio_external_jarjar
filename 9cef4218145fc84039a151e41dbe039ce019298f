@@ -16,6 +16,23 @@
       "message": "I edited Android.bp and added there the kotlin dependencies. Added ccross@ for a second opinion on dealing with these.",
       "revId": "9cef4218145fc84039a151e41dbe039ce019298f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "427b6a2f_32cd6c29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1084983
+      },
+      "writtenOn": "2023-05-24T18:57:58Z",
+      "side": 1,
+      "message": "LGTM. I also recorded b/284032015 to track trying to do this in the fork at https://github.com/google/jarjar",
+      "revId": "9cef4218145fc84039a151e41dbe039ce019298f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
