@@ -81,6 +81,7 @@ class MainProcessor implements JarProcessor
         // ANDROID-END: b/222743634 Strip annotations from system module stubs
         processors.add(new JarTransformerChain(new RemappingClassTransformer[]{ new RemappingClassTransformer(pr) }));
         processors.add(new ResourceProcessor(pr));
+        processors.add(new ServiceProcessor(pr));
         chain = new JarProcessorChain(processors.toArray(new JarProcessor[processors.size()]));
     }
 
