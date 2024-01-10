@@ -45,7 +45,11 @@ class RulesFileParser
         String line;
         while ((line = br.readLine()) != null) {
             line = stripComment(line);
+<<<<<<< HEAD   (ab6134 Add JarJar 1.4)
             if (line.isEmpty())
+=======
+            if ("".equals(line))
+>>>>>>> BRANCH (75ee7c Initial commit)
                 continue;
             String[] parts = line.split("\\s+");
             if (parts.length < 2)
