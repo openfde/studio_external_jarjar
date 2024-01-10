@@ -1,4 +1,4 @@
-/**
+/*
  * Copyright 2007 Google Inc.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,19 +16,119 @@
 
 package com.tonicsystems.jarjar.util;
 
+<<<<<<< HEAD   (c089ad Merge inital Google commit into Android main)
 import org.objectweb.asm.ClassVisitor;
 import org.objectweb.asm.commons.ClassRemapper;
 import org.objectweb.asm.commons.Remapper;
 
+=======
+>>>>>>> BRANCH (e11d56 Use the latest ASM version in jarjar)
 import com.tonicsystems.jarjar.EmptyClassVisitor;
+import java.util.Objects;
+import org.objectweb.asm.ClassVisitor;
+import org.objectweb.asm.commons.ClassRemapper;
+import org.objectweb.asm.commons.Remapper;
 
+<<<<<<< HEAD   (c089ad Merge inital Google commit into Android main)
 public class RemappingClassTransformer extends ClassRemapper
 {
     public RemappingClassTransformer(Remapper pr) {
         super(new EmptyClassVisitor(), pr);
+=======
+public class RemappingClassTransformer extends ClassRemapper {
+  public RemappingClassTransformer(Remapper pr) {
+    super(new EmptyClassVisitor(), new RemapperTracker(pr));
+  }
+
+  public void setTarget(ClassVisitor target) {
+    ((RemapperTracker) remapper).didRemap = false;
+    cv = target;
+  }
+
+  public boolean didRemap() {
+    return ((RemapperTracker) remapper).didRemap;
+  }
+
+  public static class RemapperTracker extends Remapper {
+
+    private final Remapper delegate;
+    public boolean didRemap;
+
+    RemapperTracker(Remapper delegate) {
+      this.delegate = delegate;
+      this.didRemap = false;
+>>>>>>> BRANCH (e11d56 Use the latest ASM version in jarjar)
     }
-        
-    public void setTarget(ClassVisitor target) {
-        cv = target;
+
+    @Override
+    public String mapDesc(String desc) {
+      String output = delegate.mapDesc(desc);
+      didRemap = didRemap || !Objects.equals(output, desc);
+      return output;
     }
+
+    @Override
+    public String mapType(String type) {
+      String output = delegate.mapType(type);
+      didRemap = didRemap || !Objects.equals(output, type);
+      return output;
+    }
+
+    @Override
+    public String[] mapTypes(String[] types) {
+      String[] localTypes = types.clone();
+      String[] output = delegate.mapTypes(types);
+      didRemap = didRemap || !Objects.deepEquals(output, localTypes);
+      return output;
+    }
+
+    @Override
+    public String mapMethodDesc(String desc) {
+      String output = delegate.mapMethodDesc(desc);
+      didRemap = didRemap || !Objects.equals(output, desc);
+      return output;
+    }
+
+    @Override
+    public Object mapValue(Object value) {
+      Object output = delegate.mapValue(value);
+      didRemap = didRemap || !Objects.equals(output, value);
+      return output;
+    }
+
+    @Override
+    public String mapSignature(String signature, boolean typeSignature) {
+      String output = delegate.mapSignature(signature, typeSignature);
+      didRemap = didRemap || !Objects.equals(output, signature);
+      return output;
+    }
+
+    @Override
+    public String mapMethodName(String owner, String name, String desc) {
+      String output = delegate.mapMethodName(owner, name, desc);
+      didRemap = didRemap || !Objects.equals(output, name);
+      return output;
+    }
+
+    @Override
+    public String mapInvokeDynamicMethodName(String name, String desc) {
+      String output = delegate.mapInvokeDynamicMethodName(name, desc);
+      didRemap = didRemap || !Objects.equals(output, name);
+      return output;
+    }
+
+    @Override
+    public String mapFieldName(String owner, String name, String desc) {
+      String output = delegate.mapFieldName(owner, name, desc);
+      didRemap = didRemap || !Objects.equals(output, name);
+      return output;
+    }
+
+    @Override
+    public String map(String typeName) {
+      String output = delegate.map(typeName);
+      didRemap = didRemap || !Objects.equals(output, typeName);
+      return output;
+    }
+  }
 }

@@ -1,4 +1,4 @@
-/**
+/*
  * Copyright 2007 Google Inc.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,10 +16,11 @@
 
 package com.tonicsystems.jarjar.util;
 
+import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.ClassVisitor;
 import org.objectweb.asm.ClassWriter;
-import org.objectweb.asm.Opcodes;
 
+<<<<<<< HEAD   (c089ad Merge inital Google commit into Android main)
 public class GetNameClassWriter extends ClassVisitor
 {
     private String className;
@@ -27,17 +28,32 @@ public class GetNameClassWriter extends ClassVisitor
     public GetNameClassWriter(int flags) {
         super(Opcodes.ASM9,new ClassWriter(flags));
     }
+=======
+public class GetNameClassWriter extends ClassVisitor {
+  private String className;
+>>>>>>> BRANCH (e11d56 Use the latest ASM version in jarjar)
 
-    public void visit(int version, int access, String name, String signature, String superName, String[] interfaces) {
-        className = name;
-        super.visit(version, access, name, signature, superName, interfaces);
-    }
-    
-    public String getClassName() {
-        return className;
-    }
-    
-    public byte[] toByteArray() {
-        return ((ClassWriter) cv).toByteArray();
-    }
+  public GetNameClassWriter(int flags) {
+    super(Opcodes.ASM9, new ClassWriter(flags));
+  }
+
+  @Override
+  public void visit(
+      int version,
+      int access,
+      String name,
+      String signature,
+      String superName,
+      String[] interfaces) {
+    className = name;
+    super.visit(version, access, name, signature, superName, interfaces);
+  }
+
+  public String getClassName() {
+    return className;
+  }
+
+  public byte[] toByteArray() {
+    return ((ClassWriter) cv).toByteArray();
+  }
 }

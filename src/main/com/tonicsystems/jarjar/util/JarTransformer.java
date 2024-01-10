@@ -1,4 +1,4 @@
-/**
+/*
  * Copyright 2007 Google Inc.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,11 +16,12 @@
 
 package com.tonicsystems.jarjar.util;
 
-import java.io.*;
+import java.io.IOException;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.ClassVisitor;
 import org.objectweb.asm.ClassWriter;
 
+<<<<<<< HEAD   (c089ad Merge inital Google commit into Android main)
 abstract public class JarTransformer implements JarProcessor
 {
     public boolean process(EntryStruct struct) throws IOException {
@@ -41,10 +42,37 @@ abstract public class JarTransformer implements JarProcessor
         }
         return true;
     }
+=======
+public abstract class JarTransformer implements JarProcessor {
+  @Override
+  public boolean process(EntryStruct struct) throws IOException {
+    if (struct.isClass()) {
+      ClassReader reader;
+      try {
+        reader = new ClassReader(struct.data);
+      } catch (RuntimeException e) {
+        return true; // TODO?
+      }
+      GetNameClassWriter w = new GetNameClassWriter(ClassWriter.COMPUTE_MAXS);
+      ClassVisitor visitor = transform(w);
+      reader.accept(visitor, ClassReader.EXPAND_FRAMES);
+>>>>>>> BRANCH (e11d56 Use the latest ASM version in jarjar)
 
-    abstract protected ClassVisitor transform(ClassVisitor v);
-
-    private static String pathFromName(String className) {
-        return className.replace('.', '/') + ".class";
+      boolean updateData = true;
+      if (visitor instanceof RemappingClassTransformer) {
+        updateData = ((RemappingClassTransformer) visitor).didRemap();
+      }
+      if (updateData) {
+        struct.data = w.toByteArray();
+        struct.name = pathFromName(w.getClassName());
+      }
     }
+    return true;
+  }
+
+  protected abstract ClassVisitor transform(ClassVisitor v);
+
+  private static String pathFromName(String className) {
+    return className.replace('.', '/') + ".class";
+  }
 }

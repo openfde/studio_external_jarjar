@@ -1,4 +1,4 @@
-/**
+/*
  * Copyright 2007 Google Inc.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,8 +16,11 @@
 
 package com.tonicsystems.jarjar;
 
-import junit.framework.*;
+import junit.framework.Test;
+import junit.framework.TestCase;
+import junit.framework.TestSuite;
 
+<<<<<<< HEAD   (c089ad Merge inital Google commit into Android main)
 public class WildcardTest
 extends TestCase
 {
@@ -33,7 +36,24 @@ extends TestCase
         wildcard("**/package-info", "bar/baz/@1/package-info", "foo/package-info", "bar/baz/foo/package-info");
         wildcard("**/module-info", "bar/baz/@1/module-info", "foo/module-info", "bar/baz/foo/module-info");
     }
+=======
+public class WildcardTest extends TestCase {
+  public void testWildcards() {
+    wildcard(
+        "net/sf/cglib/**",
+        "foo/@1",
+        "net/sf/cglib/proxy/Mixin$Generator",
+        "foo/proxy/Mixin$Generator");
+    wildcard("net/sf/cglib/**", "foo/@1", "net/sf/cglib/Bar", "foo/Bar");
+    wildcard("net/sf/cglib/**", "foo/@1", "net/sf/cglib/Bar/Baz", "foo/Bar/Baz");
+    wildcard("net/sf/cglib/**", "foo/@1", "net/sf/cglib/", "foo/");
+    wildcard("net/sf/cglib/**", "foo/@1", "net/sf/cglib/!", null);
+    wildcard("net/sf/cglib/*", "foo/@1", "net/sf/cglib/Bar", "foo/Bar");
+    wildcard("net/sf/cglib/*/*", "foo/@2/@1", "net/sf/cglib/Bar/Baz", "foo/Baz/Bar");
+  }
+>>>>>>> BRANCH (e11d56 Use the latest ASM version in jarjar)
 
+<<<<<<< HEAD   (c089ad Merge inital Google commit into Android main)
     private void wildcard(String pattern, String result, String value, String expect) {
         Wildcard wc = new Wildcard(pattern, result, 0);
         // System.err.println(wc);
@@ -43,8 +63,19 @@ extends TestCase
     public WildcardTest(String name) {
         super(name);
     }
+=======
+  private void wildcard(String pattern, String result, String value, String expect) {
+    Wildcard wc = new Wildcard(pattern, result);
+    // System.err.println(wc);
+    assertEquals(expect, wc.replace(value));
+  }
+>>>>>>> BRANCH (e11d56 Use the latest ASM version in jarjar)
 
-    public static Test suite() {
-        return new TestSuite(WildcardTest.class);
-    }
+  public WildcardTest(String name) {
+    super(name);
+  }
+
+  public static Test suite() {
+    return new TestSuite(WildcardTest.class);
+  }
 }
