@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "4c290e57_12dc1b4d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1944425
+      },
+      "writtenOn": "2024-02-28T16:48:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c373759_d7e6bf8d",
+      "range": {
+        "startLine": 16,
+        "startChar": 5,
+        "endLine": 16,
+        "endChar": 14
+      },
+      "revId": "d93c5c3cbd04df959c5df694ae4d851ffd119e15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "0d7a4db6_258fa9d6",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -54,6 +78,30 @@
       "writtenOn": "2024-02-28T16:18:49Z",
       "side": 1,
       "message": "This clause is redundant, instanceof should handle null correctly",
+      "range": {
+        "startLine": 45,
+        "startChar": 9,
+        "endLine": 45,
+        "endChar": 21
+      },
+      "revId": "d93c5c3cbd04df959c5df694ae4d851ffd119e15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62fcb034_65321f70",
+        "filename": "src/main/com/tonicsystems/jarjar/util/EntryStruct.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1944425
+      },
+      "writtenOn": "2024-02-28T16:48:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fc245af_6485c623",
       "range": {
         "startLine": 45,
         "startChar": 9,
