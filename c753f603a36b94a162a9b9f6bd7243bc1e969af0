@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21604812_ab71c522",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1334152
+      },
+      "writtenOn": "2024-12-12T17:39:11Z",
+      "side": 1,
+      "message": "Would be nice if the arguments were a bit friendlier but meh, given the existing ones are pretty unfriendly",
+      "revId": "c753f603a36b94a162a9b9f6bd7243bc1e969af0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
